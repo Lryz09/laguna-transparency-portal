@@ -14,7 +14,7 @@ export default defineConfig({
   shortName: 'Laguna',
   // Change this to the group that runs the portal before you deploy.
   operator: { name: 'BetterLaguna volunteers' },
-  // siteUrl: 'https://your-domain.example',  // set once deployed, for link previews
+  siteUrl: 'https://laguna-transparency-portal.laguna-transparency-portal.workers.dev',
   scope: {
     offices: [
       'Laguna 1st District Engineering Office',
