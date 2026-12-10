@@ -13,7 +13,7 @@ export default defineConfig({
   name: 'Province of Laguna',
   shortName: 'Laguna',
   operator: { name: 'BetterLaguna' },
-  siteUrl: 'https://laguna-transparency-portal.laguna-transparency-portal.workers.dev',
+  siteUrl: 'https://budget.betterlaguna.workers.dev',
   scope: {
     offices: [
       'Laguna 1st District Engineering Office',
