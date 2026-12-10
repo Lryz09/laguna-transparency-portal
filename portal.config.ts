@@ -12,8 +12,7 @@ export default defineConfig({
   kind: 'province',
   name: 'Province of Laguna',
   shortName: 'Laguna',
-  // Change this to the group that runs the portal before you deploy.
-  operator: { name: 'BetterLaguna volunteers' },
+  operator: { name: 'BetterLaguna' },
   siteUrl: 'https://laguna-transparency-portal.laguna-transparency-portal.workers.dev',
   scope: {
     offices: [
